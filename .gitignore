@@ -1,0 +1,18 @@
+# ===== ROS 2 =====
+build/
+install/
+log/
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+
+# ===== VS Code =====
+.vscode/
+
+# ===== Secrets =====
+*.gv
+*.pdf
