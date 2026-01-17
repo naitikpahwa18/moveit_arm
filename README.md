@@ -130,7 +130,11 @@ ros2 action send_goal /task_server manipulator_msgs/action/ManipulatorTask "task
 Replace `0` with `1` or `2` to trigger different tasks.
 
 ---
+### 🎥 Demo Videos
 
+- [Simulation](https://github.com/user-attachments/assets/4632e697-356f-49e3-b811-d5b0bb292200)
+
+---
 ## Project Structure (High-Level)
 
 ```text
